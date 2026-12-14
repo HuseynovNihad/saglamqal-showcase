@@ -17,6 +17,46 @@ SağlamQal is a mobile health and wellness application designed to help users bu
 
 The application combines a modern mobile experience with a modular backend infrastructure.
 
+## Application Screenshots
+
+### AI Food Recognition
+
+Capture food photos, analyze products using AI and explore estimated nutritional values.
+
+<p align="center">
+  <img src="screenshots/scan_page_mock.png" width="30%" alt="AI Food Scan"/>
+  <img src="screenshots/scan_process_mock.png" width="30%" alt="AI Processing"/>
+  <img src="screenshots/scan_result_mock.png" width="30%" alt="Nutritional Results"/>
+</p>
+
+### Daily Wellness
+
+Access personalized nutritional recommendations, monitor water intake and discover healthy recipes.
+
+<p align="center">
+  <img src="screenshots/home_mock.png" width="30%" alt="Home Dashboard"/>
+  <img src="screenshots/hydration_mock.png" width="30%" alt="Hydration Tracking"/>
+  <img src="screenshots/daily_food_mock.jpeg" width="30%" alt="Healthy Recipes"/>
+</p>
+
+### Activity Tracking
+
+Monitor daily steps, active energy expenditure, distance and historical activity statistics through native health platform integrations.
+
+<p align="center">
+  <img src="screenshots/activity_1_mock.png" width="30%" alt="Activity Overview"/>
+  <img src="screenshots/activity_2_mock.png" width="30%" alt="Activity Statistics"/>
+</p>
+
+### Personal Experience
+
+Manage saved products, personal preferences, account settings and notifications.
+
+<p align="center">
+  <img src="screenshots/favorite_mock.png" width="30%" alt="Favorites"/>
+  <img src="screenshots/profile_mock.png" width="30%" alt="User Profile"/>
+</p>
+
 ## Key Features
 
 | Feature | Description |
@@ -26,7 +66,7 @@ The application combines a modern mobile experience with a modular backend infra
 | Hydration Tracking | Monitor daily water consumption. |
 | Activity Tracking | Track steps, distance and active energy expenditure. |
 | Healthy Recipes | Discover healthy meals and recipes. |
-| Favorites | Save preferred meals and recipes. |
+| Favorites | Save preferred products. |
 | Personalized Profile | View estimated daily nutritional requirements. |
 | Localization | Azerbaijani, English, Turkish and Russian. |
 
