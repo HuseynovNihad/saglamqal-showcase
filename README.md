@@ -1,17 +1,11 @@
 
-<h1 align="center">SağlamQal</h1>
-
 <p align="center">
-  <strong>AI-powered health & wellness application</strong>
-</p>
-
-<p align="center">
-  Healthier habits. Smarter choices. Better living.
+  <img src="assets/banner.png" alt="SağlamQal — AI-powered health and wellness application" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=az.saglamqal.app">
-    <img src="https://img.shields.io/badge/Google_Play-Download-4CAF50?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play">
+    <img src="https://img.shields.io/badge/Google_Play-Download-4CAF50?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play"/>
   </a>
 </p>
 
